@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dugongbooks Readers — Prep School World Character Hub</title>
+  <title>Dugongbooks Readers — Prep School World Character Hub (5 Families · 22 Cast)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Ribeye&family=Didact+Gothic&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
@@ -21,149 +21,207 @@
     header {
       background: linear-gradient(135deg, var(--blue) 0%, var(--deep) 100%);
       color: var(--white);
-      padding: 28px 24px;
+      padding: 26px 24px;
       border-bottom: 5px solid var(--yellow);
     }
-    .header-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .header-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; justify-content: space-between; }
+    .brand-left { display: flex; align-items: center; gap: 16px; }
     .logo { width: 64px; height: 64px; object-fit: contain; background: #fff; border-radius: 50%; padding: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
     h1 { font-family: 'Ribeye', serif; font-size: 2rem; letter-spacing: 0.5px; color: var(--yellow); }
-    .subtitle { font-size: 0.95rem; opacity: 0.92; margin-top: 4px; }
-    main { max-width: 1200px; margin: 28px auto 64px; padding: 0 20px; }
-    .section-title { font-size: 1.35rem; font-weight: 700; color: var(--deep); margin: 32px 0 14px; display: flex; align-items: center; gap: 10px; }
+    .subtitle { font-size: 0.92rem; opacity: 0.92; margin-top: 3px; }
+    .stats-bar { display: flex; gap: 10px; flex-wrap: wrap; }
+    .stat-pill { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,219,0,0.45); color: #fff; font-size: 0.82rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; }
+    .filter-bar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,0.96); backdrop-filter: blur(8px);
+      border-bottom: 1px solid #DCE6F2; padding: 12px 20px;
+    }
+    .filter-inner { max-width: 1280px; margin: 0 auto; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .f-btn { border: 1.5px solid #C8D9EC; background: #fff; color: var(--deep); font-weight: 700; font-size: 0.84rem; padding: 6px 14px; border-radius: 999px; cursor: pointer; transition: 0.15s; }
+    .f-btn:hover { border-color: var(--blue); background: #EEF5FC; }
+    .f-btn.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+    .global-toggle { margin-left: auto; display: flex; gap: 6px; }
+    .g-btn { border: 1.5px solid var(--deep); background: var(--yellow); color: var(--deep); font-weight: 700; font-size: 0.8rem; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+    main { max-width: 1280px; margin: 24px auto 64px; padding: 0 20px; }
+    .family-section { margin-bottom: 36px; }
+    .family-section.hidden { display: none; }
+    .section-title { font-size: 1.3rem; font-weight: 700; color: var(--deep); margin: 24px 0 14px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .badge { background: var(--yellow); color: var(--deep); font-size: 0.78rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
-    .lineup-card { background: var(--white); border-radius: 16px; padding: 18px; box-shadow: 0 4px 18px rgba(0,62,117,0.08); border: 2px solid #E2EAF4; }
+    .lineup-card { background: var(--white); border-radius: 16px; padding: 16px; box-shadow: 0 4px 18px rgba(0,62,117,0.08); border: 2px solid #E2EAF4; margin-bottom: 20px; }
     .lineup-card img { width: 100%; border-radius: 10px; display: block; cursor: zoom-in; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
     .card { background: var(--white); border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,62,117,0.08); border: 1px solid #E2EAF4; display: flex; flex-direction: column; }
     .card-img-wrap { position: relative; background: #F2EFE8; }
     .card-img-wrap img { width: 100%; display: block; cursor: zoom-in; }
     .outfit-tabs { display: flex; gap: 6px; padding: 10px 14px 0; }
-    .tab-btn { border: 1.5px solid var(--blue); background: var(--white); color: var(--blue); font-weight: 700; font-size: 0.8rem; padding: 4px 12px; border-radius: 999px; cursor: pointer; }
+    .tab-btn { border: 1.5px solid var(--blue); background: var(--white); color: var(--blue); font-weight: 700; font-size: 0.78rem; padding: 4px 12px; border-radius: 999px; cursor: pointer; }
     .tab-btn.active { background: var(--blue); color: var(--white); }
     .card-body { padding: 14px 16px 18px; flex: 1; display: flex; flex-direction: column; gap: 6px; }
     .card-head { display: flex; justify-content: space-between; align-items: baseline; }
-    .char-name { font-size: 1.15rem; font-weight: 700; color: var(--deep); }
+    .char-name { font-size: 1.12rem; font-weight: 700; color: var(--deep); }
     .char-meta { font-size: 0.82rem; color: var(--blue); font-weight: 600; }
-    .char-desc { font-size: 0.88rem; color: var(--muted); }
+    .char-desc { font-size: 0.87rem; color: var(--muted); }
     .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
-    .tag { background: #EAF2FB; color: var(--deep); font-size: 0.76rem; font-weight: 600; padding: 3px 9px; border-radius: 6px; }
+    .tag { background: #EAF2FB; color: var(--deep); font-size: 0.75rem; font-weight: 600; padding: 3px 9px; border-radius: 6px; }
     .tag.gold { background: #FFF5B8; color: #6B4E00; }
     .modal { display: none; position: fixed; inset: 0; background: rgba(0,20,45,0.88); z-index: 999; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out; }
     .modal.open { display: flex; }
     .modal img { max-width: 96vw; max-height: 92vh; border-radius: 10px; box-shadow: 0 12px 40px rgba(0,0,0,0.45); }
-    .next-families { background: var(--white); border-radius: 16px; padding: 20px; border: 1px solid #E2EAF4; margin-top: 12px; }
-    .next-families table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-    .next-families th, .next-families td { padding: 10px 12px; border-bottom: 1px solid #EDF2F8; text-align: left; }
-    .next-families th { color: var(--deep); background: #F4F8FD; }
   </style>
 </head>
 <body>
   <header>
     <div class="header-inner">
-      <img class="logo" src="assets/dugongbooks_emblem.png" alt="Dugongbooks Logo" />
-      <div>
-        <h1>Dugongbooks Readers</h1>
-        <div class="subtitle">British Prep School World · British Ink & Watercolor Character Consistency Hub (v3.0 Fresh Start)</div>
+      <div class="brand-left">
+        <img class="logo" src="assets/dugongbooks_emblem.png" alt="Dugongbooks Logo" />
+        <div>
+          <h1>Dugongbooks Readers</h1>
+          <div class="subtitle">British Prep School World · Ink & Watercolor Character Consistency Hub (5 Families · 22 Cast · 33 Sheets)</div>
+        </div>
+      </div>
+      <div class="stats-bar">
+        <span class="stat-pill">5개 가족 · 22명</span>
+        <span class="stat-pill">프렙 스쿨 아이들 10명 (교복+평상복)</span>
+        <span class="stat-pill">워터마크 0%</span>
       </div>
     </div>
   </header>
 
-  <main>
-    <div class="section-title">주인공 황 씨 가족 6인 키 비교 라인업 <span class="badge">178cm → 58cm · 0% Watermark</span></div>
-    <div class="lineup-card">
-      <img src="characters/hwang_family_lineup_6.png" alt="Hwang Family 6-Cast Lineup" onclick="openModal(this.src)" />
-    </div>
-
-    <div class="section-title">주인공 가족 — The Hwang Family <span class="badge">교복 / 평상복 토글 지원</span></div>
-    <div class="grid">
-      <div class="card">
-        <div class="card-img-wrap"><img id="img-lily" src="characters/lily_uniform.png" alt="Lily" onclick="openModal(this.src)" /></div>
-        <div class="outfit-tabs">
-          <button class="tab-btn active" onclick="switchImg('lily','characters/lily_uniform.png',this)">교복 (Prep School)</button>
-          <button class="tab-btn" onclick="switchImg('lily','characters/lily_casual.png',this)">평상복 (Casual)</button>
-        </div>
-        <div class="card-body">
-          <div class="card-head"><span class="char-name">Lily (릴리)</span><span class="char-meta">8세 · 128cm</span></div>
-          <div class="char-desc">드라마틱한 표정과 무대 욕심의 장난꾸러기 누나. 노란 리본 핀 시그니처.</div>
-          <div class="tags"><span class="tag gold">악기: 바이올린</span><span class="tag">예체능: 발레</span></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img-wrap"><img id="img-sam" src="characters/sam_uniform.png" alt="Sam" onclick="openModal(this.src)" /></div>
-        <div class="outfit-tabs">
-          <button class="tab-btn active" onclick="switchImg('sam','characters/sam_uniform.png',this)">교복 (Prep School)</button>
-          <button class="tab-btn" onclick="switchImg('sam','characters/sam_casual.png',this)">평상복 (Casual)</button>
-        </div>
-        <div class="card-body">
-          <div class="card-head"><span class="char-name">Sam (샘)</span><span class="char-meta">6세 · 114cm</span></div>
-          <div class="char-desc">엉뚱한 장난 발상과 솔직한 팩트폭격을 날리는 막내 남동생. 삐죽 바가지 머리 시그니처.</div>
-          <div class="tags"><span class="tag gold">악기: 실로폰</span><span class="tag">예체능: 축구</span></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img-wrap"><img src="characters/mrs_hwang.png" alt="Mrs. Hwang" onclick="openModal(this.src)" /></div>
-        <div class="card-body">
-          <div class="card-head"><span class="char-name">Mrs. Hwang (Mum)</span><span class="char-meta">37세 · 165cm</span></div>
-          <div class="char-desc">재택근무 AI 영상감독. 시크한 단발과 헤드폰이 시그니처이며, 위트 있는 한마디로 상황을 정리.</div>
-          <div class="tags"><span class="tag gold">AI 영상감독 (재택)</span></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img-wrap"><img src="characters/mr_hwang.png" alt="Mr. Hwang" onclick="openModal(this.src)" /></div>
-        <div class="card-body">
-          <div class="card-head"><span class="char-name">Mr. Hwang (Dad)</span><span class="char-meta">39세 · 178cm</span></div>
-          <div class="char-desc">재택근무 프로그래머. 뿔테 안경 + 네이비 후드. “내가 코드로 해결할게!” 하다 버그로 망가지는 허당 테크 아빠.</div>
-          <div class="tags"><span class="tag gold">프로그래머 (재택)</span></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img-wrap"><img src="characters/grandma_aeja.png" alt="Grandma Aeja" onclick="openModal(this.src)" /></div>
-        <div class="card-body">
-          <div class="card-head"><span class="char-name">Grandma Aeja (애자 할머니)</span><span class="char-meta">68세 · 157cm</span></div>
-          <div class="char-desc">따로 살며 자주 놀러 오는 괴짜 부자 한국 청자 예술가 & 대량생산 도자기 회사 CEO. 비취색 실크 스카프 + 선글라스 시그니처.</div>
-          <div class="tags"><span class="tag gold">청자 예술가 · 부자 CEO</span><span class="tag">괴짜 씬스틸러</span></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img-wrap"><img src="characters/max_retriever.png" alt="Max" onclick="openModal(this.src)" /></div>
-        <div class="card-body">
-          <div class="card-head"><span class="char-name">Max (맥스)</span><span class="char-meta">3세 · 체고 58cm</span></div>
-          <div class="char-desc">복슬복슬한 황금빛 골든 리트리버. 블루·옐로 체크 반다나. 꼬리 한 번에 물감과 아이스크림을 날려버리는 순둥이 사고뭉치.</div>
-          <div class="tags"><span class="tag gold">골든 리트리버</span><span class="tag">CVC 직독: M-a-x</span></div>
-        </div>
+  <div class="filter-bar">
+    <div class="filter-inner">
+      <button class="f-btn active" onclick="filterFam('all', this)">전체 보기 (5가족)</button>
+      <button class="f-btn" onclick="filterFam('hwang', this)">황 씨 가족 (주인공)</button>
+      <button class="f-btn" onclick="filterFam('park', this)">박 씨 가족 (오렌지 농장)</button>
+      <button class="f-btn" onclick="filterFam('kim', this)">김 씨 가족 (아이스크림 카페)</button>
+      <button class="f-btn" onclick="filterFam('bang', this)">방 씨 가족 (방 부동산)</button>
+      <button class="f-btn" onclick="filterFam('cho', this)">조 씨 가족 (의사·병원장)</button>
+      <div class="global-toggle">
+        <button class="g-btn" onclick="setAllKids('uniform')">전체 아이들: 교복</button>
+        <button class="g-btn" onclick="setAllKids('casual')">전체 아이들: 평상복</button>
       </div>
     </div>
+  </div>
 
-    <div class="section-title">예정된 이웃 4가족 (프렙 스쿨 친구 8명 · 다음 배치) <span class="badge">Stage 2 제작 대기</span></div>
-    <div class="next-families">
-      <table>
-        <thead>
-          <tr><th>가족</th><th>부모 직업</th><th>자녀 1 (악기 · 예체능)</th><th>자녀 2 (악기 · 예체능)</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>Mr. & Mrs. Park</strong></td><td>오렌지 농장 운영</td><td>Noah (8세 · 드럼 · 하키)</td><td>Chloe (6세 · 플루트 · 체조)</td></tr>
-          <tr><td><strong>Mr. & Mrs. Kim</strong></td><td>아이스크림 카페 운영</td><td>Leo (7세 · 피아노 · 검도)</td><td>Mia (6세 · 첼로 · 발레)</td></tr>
-          <tr><td><strong>Mr. & Mrs. Bang</strong></td><td>방(房) 부동산 운영</td><td>Ben (8세 · 기타 · 수구)</td><td>Jay (6세 · 트럼펫 · 축구)</td></tr>
-          <tr><td><strong>Dr. & Mrs. Cho</strong></td><td>의사 아빠 · 병원장 엄마</td><td>Ryan (8세 · 클라리넷 · 검도)</td><td>Hannah (6세 · 우쿨렐레 · 도예)</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </main>
+  <main id="app"></main>
 
   <div class="modal" id="modal" onclick="this.classList.remove('open')">
     <img id="modal-img" src="" alt="Zoomed sheet" />
   </div>
 
   <script>
+    const FAMILIES = [
+      {
+        id: 'hwang',
+        title: '① 주인공 가족 — The Hwang Family (재택 크리에이티브·테크 가족)',
+        badge: 'AI 영상감독 엄마 · 프로그래머 아빠 · 청자 CEO 애자 할머니 · 골든 리트리버',
+        lineup: 'characters/hwang_family_lineup_6.png',
+        members: [
+          { id: 'lily', name: 'Lily (릴리)', meta: '8세 · 128cm', uniform: 'characters/lily_uniform.png', casual: 'characters/lily_casual.png', desc: '드라마틱한 표정과 무대 욕심의 장난꾸러기 누나. Mia와 발레반 단짝.', tags: ['악기: 바이올린', '예체능: 발레'] },
+          { id: 'sam', name: 'Sam (샘)', meta: '6세 · 114cm', uniform: 'characters/sam_uniform.png', casual: 'characters/sam_casual.png', desc: '엉뚱한 장난 발상과 솔직한 팩트폭격 막내. Jay와 축구부 단짝.', tags: ['악기: 실로폰', '예체능: 축구'] },
+          { id: 'mrs_hwang', name: 'Mrs. Hwang (Mum)', meta: '37세 · 165cm', img: 'characters/mrs_hwang.png', desc: '재택근무 AI 영상감독. 시크한 단발+헤드폰 시그니처, 위트 있는 한마디.', tags: ['AI 영상감독 (재택)'] },
+          { id: 'mr_hwang', name: 'Mr. Hwang (Dad)', meta: '39세 · 178cm', img: 'characters/mr_hwang.png', desc: '재택근무 프로그래머. 뿔테 안경+네이비 후드. 코드·기계로 해결하려다 버그 폭발하는 허당 아빠.', tags: ['프로그래머 (재택)'] },
+          { id: 'grandma_aeja', name: 'Grandma Aeja (애자 할머니)', meta: '68세 · 157cm', img: 'characters/grandma_aeja.png', desc: '따로 살며 자주 놀러 오는 괴짜 부자 한국 청자 예술가 & 대량생산 회사 CEO. 비취 스카프+선글라스.', tags: ['청자 예술가 · 부자 CEO', '괴짜 씬스틸러'] },
+          { id: 'max', name: 'Max (맥스)', meta: '3세 · 체고 58cm', img: 'characters/max_retriever.png', desc: '복슬복슬한 황금빛 골든 리트리버. 꼬리 한 번에 물감과 아이스크림을 날려버리는 순둥이 사고뭉치.', tags: ['골든 리트리버', 'CVC: M-a-x'] }
+        ]
+      },
+      {
+        id: 'park',
+        title: '② 이웃 가족 — Mr. & Mrs. Park (오렌지 농장 가족)',
+        badge: '햇살 가득한 오렌지 농장 운영 · 아들 1 · 딸 1',
+        members: [
+          { id: 'noah', name: 'Noah (노아)', meta: '8세 · 130cm', uniform: 'characters/noah_uniform.png', casual: 'characters/noah_casual.png', desc: '하키 스틱으로 농장 오렌지를 퍽처럼 쳐버리는 에너자이저 소년.', tags: ['악기: 드럼', '예체능: 하키'] },
+          { id: 'chloe', name: 'Chloe (클로이)', meta: '6세 · 115cm', uniform: 'characters/chloe_uniform.png', casual: 'characters/chloe_casual.png', desc: '걸어 다니지 않고 물구나무·옆돌기로 이동하다 오렌지 바구니를 엎는 엉뚱 소녀.', tags: ['악기: 플루트', '예체능: 체조'] },
+          { id: 'mr_park', name: 'Mr. Park', meta: '40세 · 176cm', img: 'characters/mr_park.png', desc: '주황 모자와 데님 멜빵바지가 트레이드마크인 유쾌한 오렌지 농장 아빠.', tags: ['오렌지 농장 운영'] },
+          { id: 'mrs_park', name: 'Mrs. Park', meta: '38세 · 163cm', img: 'characters/mrs_park.png', desc: '데님 앞치마를 두르고 생과일 주스와 농장 체험을 이끄는 따뜻한 엄마.', tags: ['오렌지 농장 운영'] }
+        ]
+      },
+      {
+        id: 'kim',
+        title: '③ 이웃 가족 — Mr. & Mrs. Kim (아이스크림 카페 가족)',
+        badge: '마을 최고 인기 아이스크림 카페 · 아들 1 · 딸 1',
+        members: [
+          { id: 'leo', name: 'Leo (레오)', meta: '7세 · 124cm', uniform: 'characters/leo_uniform.png', casual: 'characters/leo_casual.png', desc: '평소엔 순하지만 검도 죽도만 들면 기합을 외치는 반전 소년. Ryan과 검도부 단짝.', tags: ['악기: 피아노', '예체능: 검도'] },
+          { id: 'mia', name: 'Mia (미아)', meta: '6세 · 113cm', uniform: 'characters/mia_uniform.png', casual: 'characters/mia_casual.png', desc: 'Lily와 발레반 단짝! 카페에서도 빙글빙글 턴을 돌며 서빙하다 코믹 사고 유발.', tags: ['악기: 첼로', '예체능: 발레'] },
+          { id: 'mr_kim', name: 'Mr. Kim', meta: '39세 · 175cm', img: 'characters/mr_kim.png', desc: '민트 줄무늬 앞치마를 두르고 엉뚱한 신메뉴 아이스크림을 개발하는 유쾌한 아빠.', tags: ['아이스크림 카페'] },
+          { id: 'mrs_kim', name: 'Mrs. Kim', meta: '37세 · 162cm', img: 'characters/mrs_kim.png', desc: '민트 헤어밴드와 밝은 미소로 아이들의 방과 후 아지트를 지키는 엄마.', tags: ['아이스크림 카페'] }
+        ]
+      },
+      {
+        id: 'bang',
+        title: '④ 이웃 가족 — Mr. & Mrs. Bang (방 부동산 가족)',
+        badge: '방(房) 부동산 · 영어 의성어 "Bang!" 언어유희 · 아들 2',
+        members: [
+          { id: 'ben', name: 'Ben (벤)', meta: '8세 · 131cm', uniform: 'characters/ben_uniform.png', casual: 'characters/ben_casual.png', desc: '수구공 하나면 수영장 전체를 물벼락으로 만드는 장난꾸러기 형제의 대장.', tags: ['악기: 기타', '예체능: 수구'] },
+          { id: 'jay', name: 'Jay (제이)', meta: '6세 · 116cm', uniform: 'characters/jay_uniform.png', casual: 'characters/jay_casual.png', desc: 'Sam과 축구부 단짝! 장난 타이밍마다 트럼펫으로 “빠밤!” 효과음 담당.', tags: ['악기: 트럼펫', '예체능: 축구'] },
+          { id: 'mr_bang', name: 'Mr. Bang', meta: '41세 · 179cm', img: 'characters/mr_bang.png', desc: '노란 넥타이와 열쇠 꾸러미를 들고 활기차게 뛰어다니는 방(房) 부동산 사장님.', tags: ['부동산 운영'] },
+          { id: 'mrs_bang', name: 'Mrs. Bang', meta: '39세 · 166cm', img: 'characters/mrs_bang.png', desc: '카멜 블레이저에 클립보드를 든 깔끔·유능한 부동산 공동 대표 엄마.', tags: ['부동산 운영'] }
+        ]
+      },
+      {
+        id: 'cho',
+        title: '⑤ 이웃 가족 — Dr. Cho & Mrs. Cho (의사·병원장 가족)',
+        badge: '의사 아버지 · 병원 운영 어머니 · 아들 1 · 딸 1',
+        members: [
+          { id: 'ryan', name: 'Ryan (라이언)', meta: '8세 · 129cm', uniform: 'characters/ryan_uniform.png', casual: 'characters/ryan_casual.png', desc: '평소엔 원칙주의 모범생이지만 Leo와 검도 호구만 쓰면 승부욕이 폭발하는 갭모에 허당.', tags: ['악기: 클라리넷', '예체능: 검도'] },
+          { id: 'hannah', name: 'Hannah (한나)', meta: '6세 · 114cm', uniform: 'characters/hannah_uniform.png', casual: 'characters/hannah_casual.png', desc: '둥근 안경 쓴 애자 할머니의 열렬한 꼬마 도예 제자! 엉뚱한 괴물 컵 장인.', tags: ['악기: 우쿨렐레', '예체능: 도예'] },
+          { id: 'dr_cho', name: 'Dr. Cho', meta: '42세 · 177cm', img: 'characters/dr_cho.png', desc: '하얀 가운과 청진기를 두른 다정하고 꼼꼼한 마을 주치의 아빠.', tags: ['의사 (Doctor)'] },
+          { id: 'mrs_cho', name: 'Mrs. Cho', meta: '40세 · 167cm', img: 'characters/mrs_cho.png', desc: '카리스마 넘치는 병원장 엄마. 학교 행사에서도 든든한 해결사.', tags: ['병원장 (Hospital Director)'] }
+        ]
+      }
+    ];
+
+    const app = document.getElementById('app');
+    FAMILIES.forEach(fam => {
+      const sec = document.createElement('section');
+      sec.className = 'family-section';
+      sec.dataset.family = fam.id;
+      let html = `<div class="section-title">${fam.title} <span class="badge">${fam.badge}</span></div>`;
+      if (fam.lineup) {
+        html += `<div class="lineup-card"><img src="${fam.lineup}" alt="${fam.title} Lineup" onclick="openModal(this.src)" /></div>`;
+      }
+      html += `<div class="grid">`;
+      fam.members.forEach(m => {
+        const isKid = Boolean(m.uniform);
+        const startImg = isKid ? m.uniform : m.img;
+        html += `
+          <div class="card">
+            <div class="card-img-wrap">
+              <img id="img-${m.id}" src="${startImg}" alt="${m.name}" onclick="openModal(this.src)" ${isKid ? `data-uniform="${m.uniform}" data-casual="${m.casual}"` : ''} />
+            </div>
+            ${isKid ? `
+              <div class="outfit-tabs" data-kid="${m.id}">
+                <button class="tab-btn active" data-mode="uniform" onclick="switchImg('${m.id}','${m.uniform}',this)">교복 (Prep School)</button>
+                <button class="tab-btn" data-mode="casual" onclick="switchImg('${m.id}','${m.casual}',this)">평상복 (Casual)</button>
+              </div>` : ''}
+            <div class="card-body">
+              <div class="card-head"><span class="char-name">${m.name}</span><span class="char-meta">${m.meta}</span></div>
+              <div class="char-desc">${m.desc}</div>
+              <div class="tags">${m.tags.map((t, idx) => `<span class="tag ${idx===0?'gold':''}">${t}</span>`).join('')}</div>
+            </div>
+          </div>`;
+      });
+      html += `</div>`;
+      sec.innerHTML = html;
+      app.appendChild(sec);
+    });
+
     function switchImg(id, src, btn) {
       document.getElementById('img-' + id).src = src;
       btn.parentElement.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
+    }
+    function setAllKids(mode) {
+      document.querySelectorAll('.outfit-tabs').forEach(wrap => {
+        const btn = wrap.querySelector(`[data-mode="${mode}"]`);
+        if (btn) btn.click();
+      });
+    }
+    function filterFam(id, btn) {
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.family-section').forEach(sec => {
+        sec.classList.toggle('hidden', id !== 'all' && sec.dataset.family !== id);
+      });
     }
     function openModal(src) {
       document.getElementById('modal-img').src = src;

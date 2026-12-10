@@ -1,7 +1,8 @@
 {
   "schema_version": "3.0",
   "brand": "Dugongbooks Readers",
-  "world_title": "Dugongbooks Prep School World",
+  "world_title": "Dugongbooks San Francisco Prep School World",
+  "setting_city": "San Francisco, California (British-style International Prep School)",
   "art_style": {
     "track": "british_ink_and_watercolor",
     "style_core": "Classic British children's picture book illustration, hand-drawn fine dark sepia-black dip-pen ink outlines with light sketchy hatching, warm transparent watercolor and gentle gouache washes on textured cream cold-press watercolor paper, lively expressive playful faces with subtle rosy cheeks, bright natural daylight palette. Strictly traditional hand-painted ink-and-watercolor storybook illustration ONLY (NO photorealism, NO 3D CGI, NO anime, NO glossy digital airbrush).",
@@ -82,30 +83,30 @@
       ]
     },
     {
-      "family_id": "park_family",
-      "family_name": "The Park Family (Orange Farm)",
-      "work_profile": "Orange Farm Owners (Mr. Park & Mrs. Park)",
+      "family_id": "santos_family",
+      "family_name": "The Santos Family (California Orange Farm · Filipino-American)",
+      "work_profile": "California Orange Farm Owners (Mr. Santos & Mrs. Santos)",
       "members": [
-        { "id": "mr_park", "name": "Mr. Park", "role": "Orange Farm Father", "age": 40, "height_cm": 176 },
-        { "id": "mrs_park", "name": "Mrs. Park", "role": "Orange Farm Mother", "age": 38, "height_cm": 163 },
-        { "id": "noah_park", "name": "Noah", "role": "Son", "age": 8, "height_cm": 130, "instrument": "Drums", "sport_art": "Field Hockey" },
-        { "id": "chloe_park", "name": "Chloe", "role": "Daughter", "age": 6, "height_cm": 115, "instrument": "Flute", "sport_art": "Gymnastics" }
+        { "id": "mr_santos", "name": "Mr. Santos", "role": "Orange Farm Father", "age": 40, "height_cm": 176 },
+        { "id": "mrs_santos", "name": "Mrs. Santos", "role": "Orange Farm Mother", "age": 38, "height_cm": 163 },
+        { "id": "noah_santos", "name": "Noah", "role": "Son", "age": 8, "height_cm": 130, "instrument": "Drums", "sport_art": "Field Hockey" },
+        { "id": "chloe_santos", "name": "Chloe", "role": "Daughter", "age": 6, "height_cm": 115, "instrument": "Flute", "sport_art": "Gymnastics" }
       ]
     },
     {
-      "family_id": "kim_family",
-      "family_name": "The Kim Family (Ice Cream Cafe)",
-      "work_profile": "Artisan Ice Cream Cafe Owners (Mr. Kim & Mrs. Kim)",
+      "family_id": "sato_family",
+      "family_name": "The Sato Family (SF Artisan Ice Cream Cafe · Japanese-American)",
+      "work_profile": "San Francisco Artisan Ice Cream Cafe Owners (Mr. Sato & Mrs. Sato)",
       "members": [
-        { "id": "mr_kim", "name": "Mr. Kim", "role": "Ice Cream Cafe Father", "age": 39, "height_cm": 175 },
-        { "id": "mrs_kim", "name": "Mrs. Kim", "role": "Ice Cream Cafe Mother", "age": 37, "height_cm": 162 },
-        { "id": "leo_kim", "name": "Leo", "role": "Son", "age": 7, "height_cm": 124, "instrument": "Piano", "sport_art": "Kendo" },
-        { "id": "mia_kim", "name": "Mia", "role": "Daughter", "age": 6, "height_cm": 113, "instrument": "Cello", "sport_art": "Ballet" }
+        { "id": "mr_sato", "name": "Mr. Sato", "role": "Ice Cream Cafe Father", "age": 39, "height_cm": 175 },
+        { "id": "mrs_sato", "name": "Mrs. Sato", "role": "Ice Cream Cafe Mother", "age": 37, "height_cm": 162 },
+        { "id": "leo_sato", "name": "Leo", "role": "Son", "age": 7, "height_cm": 124, "instrument": "Piano", "sport_art": "Kendo" },
+        { "id": "mia_sato", "name": "Mia", "role": "Daughter", "age": 6, "height_cm": 113, "instrument": "Cello", "sport_art": "Ballet" }
       ]
     },
     {
       "family_id": "bang_family",
-      "family_name": "The Bang Family (Real Estate Agency)",
+      "family_name": "The Bang Family (SF Victorian Real Estate · Korean-American)",
       "work_profile": "Real Estate Agents (Mr. Bang & Mrs. Bang — '방 부동산' / 'Bang!' pun)",
       "members": [
         { "id": "mr_bang", "name": "Mr. Bang", "role": "Real Estate Father", "age": 41, "height_cm": 179 },
@@ -115,24 +116,24 @@
       ]
     },
     {
-      "family_id": "cho_family",
-      "family_name": "The Cho Family (Doctor & Hospital Director)",
-      "work_profile": "Doctor Father (Dr. Cho) + Hospital Director Mother (Mrs. Cho)",
+      "family_id": "patel_family",
+      "family_name": "The Patel Family (SF Doctor & Hospital Director · Indian-American)",
+      "work_profile": "Doctor Father (Dr. Patel) + Hospital Director Mother (Mrs. Patel)",
       "members": [
-        { "id": "dr_cho", "name": "Dr. Cho", "role": "Doctor Father", "age": 42, "height_cm": 177 },
-        { "id": "mrs_cho", "name": "Mrs. Cho", "role": "Hospital Director Mother", "age": 40, "height_cm": 167 },
-        { "id": "ryan_cho", "name": "Ryan", "role": "Son", "age": 8, "height_cm": 129, "instrument": "Clarinet", "sport_art": "Kendo" },
-        { "id": "hannah_cho", "name": "Hannah", "role": "Daughter", "age": 6, "height_cm": 114, "instrument": "Ukulele", "sport_art": "Pottery (Grandma Aeja's apprentice)" }
+        { "id": "dr_patel", "name": "Dr. Patel", "role": "Doctor Father", "age": 42, "height_cm": 177 },
+        { "id": "mrs_patel", "name": "Mrs. Patel", "role": "Hospital Director Mother", "age": 40, "height_cm": 167 },
+        { "id": "ryan_patel", "name": "Ryan", "role": "Son", "age": 8, "height_cm": 129, "instrument": "Clarinet", "sport_art": "Kendo" },
+        { "id": "hannah_patel", "name": "Hannah", "role": "Daughter", "age": 6, "height_cm": 114, "instrument": "Ukulele", "sport_art": "Pottery (Grandma Aeja's apprentice)" }
       ]
     }
   ],
   "core_locations": [
-    "Hwang Family WFH Studio Home & Garden (AI film studio + coding desk + backyard)",
-    "British Prep School Campus (Main hall, sports field, music room, pottery/art room)",
-    "Grandma Aeja's Celadon Ceramic Studio & Factory Showroom",
-    "Mr. & Mrs. Park's Sunny Orange Farm",
-    "Mr. & Mrs. Kim's Ice Cream Cafe",
-    "Mr. & Mrs. Bang's Real Estate Office & Open-House Street",
-    "Dr. & Mrs. Cho's Community Hospital & Clinic"
+    "Hwang Family San Francisco Victorian WFH Studio Home & Garden",
+    "San Francisco British-style Prep School Campus (Hilltop view of Golden Gate)",
+    "Grandma Aeja's Celadon Ceramic Studio & Showroom",
+    "Mr. & Mrs. Santos's Sunny California Orange Farm",
+    "Mr. & Mrs. Sato's San Francisco Artisan Ice Cream Cafe",
+    "Mr. & Mrs. Bang's SF Victorian Real Estate Office & Cable Car Street",
+    "Dr. & Mrs. Patel's San Francisco Community Hospital & Clinic"
   ]
 }

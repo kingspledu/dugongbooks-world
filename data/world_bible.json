@@ -1,0 +1,138 @@
+{
+  "schema_version": "3.0",
+  "brand": "Dugongbooks Readers",
+  "world_title": "Dugongbooks Prep School World",
+  "art_style": {
+    "track": "british_ink_and_watercolor",
+    "style_core": "Classic British children's picture book illustration, hand-drawn fine dark sepia-black dip-pen ink outlines with light sketchy hatching, warm transparent watercolor and gentle gouache washes on textured cream cold-press watercolor paper, lively expressive playful faces with subtle rosy cheeks, bright natural daylight palette. Strictly traditional hand-painted ink-and-watercolor storybook illustration ONLY (NO photorealism, NO 3D CGI, NO anime, NO glossy digital airbrush).",
+    "prep_school_uniform": "British Prep School uniform: navy-blue blazer with gold-yellow trim, crisp white shirt, blue-and-yellow striped tie, gray pleated skirt or gray shorts, navy knee-high socks, polished black leather school shoes."
+  },
+  "families": [
+    {
+      "family_id": "hwang_family",
+      "family_name": "The Hwang Family (Main Family)",
+      "work_profile": "WFH Creative & Tech Family (AI Film Director Mum + Programmer Dad)",
+      "members": [
+        {
+          "id": "lily_hwang",
+          "name": "Lily",
+          "role": "Main Sister",
+          "age": 8,
+          "height_cm": 128,
+          "instrument": "Violin",
+          "sport_art": "Ballet",
+          "comedy_role": "Dramatic mischievous leader (Ballet buddy with Mia)",
+          "visual_signature": "8yo Korean-American girl, long dark-brown hair in neat half-up style with a bright yellow ribbon clip, expressive lively eyes, mischievous grin. Prep school uniform (navy blazer, blue-and-yellow striped tie, gray pleated skirt) or casual bright yellow cardigan over white tee and denim skirt."
+        },
+        {
+          "id": "sam_hwang",
+          "name": "Sam",
+          "role": "Main Younger Brother",
+          "age": 6,
+          "height_cm": 114,
+          "instrument": "Xylophone",
+          "sport_art": "Football (Soccer)",
+          "comedy_role": "Playful prankster & brutally honest kid (Football buddy with Jay)",
+          "visual_signature": "6yo Korean-American boy, slightly spiky cute dark bowl-cut hair, round cheeks, big cheeky grin. Prep school uniform (navy blazer, blue-and-yellow tie, gray shorts, knee socks) or casual sky-blue hoodie, navy shorts, and soccer cleats/sneakers."
+        },
+        {
+          "id": "mrs_hwang",
+          "name": "Mrs. Hwang (Mum)",
+          "role": "Mother · AI Film Director (WFH)",
+          "age": 37,
+          "height_cm": 165,
+          "instrument": null,
+          "sport_art": "AI Film Directing",
+          "comedy_role": "Cool deadpan mom whose home studio shoots get photobombed by kids & Max",
+          "visual_signature": "37yo stylish Korean mother, sleek chin-length dark bob hair, warm witty smile, wearing a chic cream-and-navy shirt with rolled sleeves, wide-leg trousers, sleek sneakers, often holding a tablet or wearing compact headphones around her neck."
+        },
+        {
+          "id": "mr_hwang",
+          "name": "Mr. Hwang (Dad)",
+          "role": "Father · Programmer (WFH)",
+          "age": 39,
+          "height_cm": 178,
+          "instrument": null,
+          "sport_art": "Coding & Gadgets",
+          "comedy_role": "Confident-incompetent tech dad whose smart fixes and code bugs cause hilarious chaos",
+          "visual_signature": "39yo warm Korean father, short neat black hair, round dark-rimmed eyeglasses, cheerful smile, wearing a cozy navy-blue zip hoodie over a white tee, khaki chinos, and casual blue-and-white sneakers."
+        },
+        {
+          "id": "grandma_aeja",
+          "name": "Grandma Aeja",
+          "role": "Eccentric Wealthy Celadon Ceramic Artist & Factory CEO (Lives separately, visits often; no grandfather)",
+          "age": 68,
+          "height_cm": 157,
+          "instrument": null,
+          "sport_art": "Korean Celadon Ceramics (청자)",
+          "comedy_role": "Eccentric wealthy artist grandma bringing outrageous gifts, clay chaos, and big-scale pranks",
+          "visual_signature": "68yo lively eccentric Korean grandmother, chic short wavy silver-white hair, twinkling mischievous eyes, wearing a luminous celadon jade-green silk scarf, stylish round tinted sunglasses perched on her head or nose, an artistic cream-and-jade smock jacket (or pottery apron when working), dark tailored slacks, and elegant loafers."
+        },
+        {
+          "id": "max_retriever",
+          "name": "Max",
+          "role": "Family Golden Retriever",
+          "age": 3,
+          "height_cm": 58,
+          "instrument": null,
+          "sport_art": "Ball chasing & snack stealing",
+          "comedy_role": "Big fluffy lovable troublemaker whose tail sweeps away paint, clay, and ice cream",
+          "visual_signature": "Large cheerful fluffy golden retriever dog (58cm tall at shoulder), warm honey-gold feathery coat, big floppy golden ears, happy tongue-out grin, wagging feathery tail, wearing a bright blue-and-yellow plaid bandana around his neck."
+        }
+      ]
+    },
+    {
+      "family_id": "park_family",
+      "family_name": "The Park Family (Orange Farm)",
+      "work_profile": "Orange Farm Owners (Mr. Park & Mrs. Park)",
+      "members": [
+        { "id": "mr_park", "name": "Mr. Park", "role": "Orange Farm Father", "age": 40, "height_cm": 176 },
+        { "id": "mrs_park", "name": "Mrs. Park", "role": "Orange Farm Mother", "age": 38, "height_cm": 163 },
+        { "id": "noah_park", "name": "Noah", "role": "Son", "age": 8, "height_cm": 130, "instrument": "Drums", "sport_art": "Field Hockey" },
+        { "id": "chloe_park", "name": "Chloe", "role": "Daughter", "age": 6, "height_cm": 115, "instrument": "Flute", "sport_art": "Gymnastics" }
+      ]
+    },
+    {
+      "family_id": "kim_family",
+      "family_name": "The Kim Family (Ice Cream Cafe)",
+      "work_profile": "Artisan Ice Cream Cafe Owners (Mr. Kim & Mrs. Kim)",
+      "members": [
+        { "id": "mr_kim", "name": "Mr. Kim", "role": "Ice Cream Cafe Father", "age": 39, "height_cm": 175 },
+        { "id": "mrs_kim", "name": "Mrs. Kim", "role": "Ice Cream Cafe Mother", "age": 37, "height_cm": 162 },
+        { "id": "leo_kim", "name": "Leo", "role": "Son", "age": 7, "height_cm": 124, "instrument": "Piano", "sport_art": "Kendo" },
+        { "id": "mia_kim", "name": "Mia", "role": "Daughter", "age": 6, "height_cm": 113, "instrument": "Cello", "sport_art": "Ballet" }
+      ]
+    },
+    {
+      "family_id": "bang_family",
+      "family_name": "The Bang Family (Real Estate Agency)",
+      "work_profile": "Real Estate Agents (Mr. Bang & Mrs. Bang — '방 부동산' / 'Bang!' pun)",
+      "members": [
+        { "id": "mr_bang", "name": "Mr. Bang", "role": "Real Estate Father", "age": 41, "height_cm": 179 },
+        { "id": "mrs_bang", "name": "Mrs. Bang", "role": "Real Estate Mother", "age": 39, "height_cm": 166 },
+        { "id": "ben_bang", "name": "Ben", "role": "Older Son", "age": 8, "height_cm": 131, "instrument": "Guitar", "sport_art": "Water Polo" },
+        { "id": "jay_bang", "name": "Jay", "role": "Younger Son", "age": 6, "height_cm": 116, "instrument": "Trumpet", "sport_art": "Football (Soccer)" }
+      ]
+    },
+    {
+      "family_id": "cho_family",
+      "family_name": "The Cho Family (Doctor & Hospital Director)",
+      "work_profile": "Doctor Father (Dr. Cho) + Hospital Director Mother (Mrs. Cho)",
+      "members": [
+        { "id": "dr_cho", "name": "Dr. Cho", "role": "Doctor Father", "age": 42, "height_cm": 177 },
+        { "id": "mrs_cho", "name": "Mrs. Cho", "role": "Hospital Director Mother", "age": 40, "height_cm": 167 },
+        { "id": "ryan_cho", "name": "Ryan", "role": "Son", "age": 8, "height_cm": 129, "instrument": "Clarinet", "sport_art": "Kendo" },
+        { "id": "hannah_cho", "name": "Hannah", "role": "Daughter", "age": 6, "height_cm": 114, "instrument": "Ukulele", "sport_art": "Pottery (Grandma Aeja's apprentice)" }
+      ]
+    }
+  ],
+  "core_locations": [
+    "Hwang Family WFH Studio Home & Garden (AI film studio + coding desk + backyard)",
+    "British Prep School Campus (Main hall, sports field, music room, pottery/art room)",
+    "Grandma Aeja's Celadon Ceramic Studio & Factory Showroom",
+    "Mr. & Mrs. Park's Sunny Orange Farm",
+    "Mr. & Mrs. Kim's Ice Cream Cafe",
+    "Mr. & Mrs. Bang's Real Estate Office & Open-House Street",
+    "Dr. & Mrs. Cho's Community Hospital & Clinic"
+  ]
+}

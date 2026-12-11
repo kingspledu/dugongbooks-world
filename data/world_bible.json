@@ -83,23 +83,23 @@
       ]
     },
     {
-      "family_id": "santos_family",
-      "family_name": "The Santos Family (California Orange Farm · Filipino-American)",
-      "work_profile": "California Orange Farm Owners (Mr. Santos & Mrs. Santos)",
+      "family_id": "miller_family",
+      "family_name": "The Miller Family (California Orange Farm · White American)",
+      "work_profile": "California Orange Farm Owners (Mr. Miller & Mrs. Miller)",
       "members": [
-        { "id": "mr_santos", "name": "Mr. Santos", "role": "Orange Farm Father", "age": 40, "height_cm": 176 },
-        { "id": "mrs_santos", "name": "Mrs. Santos", "role": "Orange Farm Mother", "age": 38, "height_cm": 163 },
-        { "id": "noah_santos", "name": "Noah", "role": "Son", "age": 8, "height_cm": 130, "instrument": "Drums", "sport_art": "Field Hockey" },
-        { "id": "chloe_santos", "name": "Chloe", "role": "Daughter", "age": 6, "height_cm": 115, "instrument": "Flute", "sport_art": "Gymnastics" }
+        { "id": "mr_miller", "name": "Mr. Miller", "role": "Orange Farm Father", "age": 41, "height_cm": 181 },
+        { "id": "mrs_miller", "name": "Mrs. Miller", "role": "Orange Farm Mother", "age": 38, "height_cm": 165 },
+        { "id": "noah_miller", "name": "Noah", "role": "Son", "age": 8, "height_cm": 130, "instrument": "Drums", "sport_art": "Field Hockey" },
+        { "id": "chloe_miller", "name": "Chloe", "role": "Daughter", "age": 6, "height_cm": 115, "instrument": "Flute", "sport_art": "Gymnastics" }
       ]
     },
     {
       "family_id": "sato_family",
-      "family_name": "The Sato Family (SF Artisan Ice Cream Cafe · Japanese-American)",
-      "work_profile": "San Francisco Artisan Ice Cream Cafe Owners (Mr. Sato & Mrs. Sato)",
+      "family_name": "The Sato Family (SF Family Restaurant · Japanese-American)",
+      "work_profile": "San Francisco Family Restaurant Owners (Mr. Sato & Mrs. Sato)",
       "members": [
-        { "id": "mr_sato", "name": "Mr. Sato", "role": "Ice Cream Cafe Father", "age": 39, "height_cm": 175 },
-        { "id": "mrs_sato", "name": "Mrs. Sato", "role": "Ice Cream Cafe Mother", "age": 37, "height_cm": 162 },
+        { "id": "mr_sato", "name": "Mr. Sato", "role": "Family Restaurant Chef & Father", "age": 39, "height_cm": 175 },
+        { "id": "mrs_sato", "name": "Mrs. Sato", "role": "Family Restaurant Manager & Mother", "age": 37, "height_cm": 162 },
         { "id": "leo_sato", "name": "Leo", "role": "Son", "age": 7, "height_cm": 124, "instrument": "Piano", "sport_art": "Kendo" },
         { "id": "mia_sato", "name": "Mia", "role": "Daughter", "age": 6, "height_cm": 113, "instrument": "Cello", "sport_art": "Ballet" }
       ]
@@ -116,14 +116,14 @@
       ]
     },
     {
-      "family_id": "patel_family",
-      "family_name": "The Patel Family (SF Doctor & Hospital Director · Indian-American)",
-      "work_profile": "Doctor Father (Dr. Patel) + Hospital Director Mother (Mrs. Patel)",
+      "family_id": "brooks_family",
+      "family_name": "The Brooks Family (SF Doctor & Hospital Director · Black American)",
+      "work_profile": "Doctor Father (Dr. Brooks) + Hospital Director Mother (Mrs. Brooks)",
       "members": [
-        { "id": "dr_patel", "name": "Dr. Patel", "role": "Doctor Father", "age": 42, "height_cm": 177 },
-        { "id": "mrs_patel", "name": "Mrs. Patel", "role": "Hospital Director Mother", "age": 40, "height_cm": 167 },
-        { "id": "ryan_patel", "name": "Ryan", "role": "Son", "age": 8, "height_cm": 129, "instrument": "Clarinet", "sport_art": "Kendo" },
-        { "id": "hannah_patel", "name": "Hannah", "role": "Daughter", "age": 6, "height_cm": 114, "instrument": "Ukulele", "sport_art": "Pottery (Grandma Aeja's apprentice)" }
+        { "id": "dr_brooks", "name": "Dr. Brooks", "role": "Doctor Father", "age": 42, "height_cm": 180 },
+        { "id": "mrs_brooks", "name": "Mrs. Brooks", "role": "Hospital Director Mother", "age": 40, "height_cm": 168 },
+        { "id": "ryan_brooks", "name": "Ryan", "role": "Son", "age": 8, "height_cm": 129, "instrument": "Clarinet", "sport_art": "Kendo" },
+        { "id": "hannah_brooks", "name": "Hannah", "role": "Daughter", "age": 6, "height_cm": 114, "instrument": "Ukulele", "sport_art": "Pottery (Grandma Aeja's apprentice)" }
       ]
     }
   ],
@@ -131,9 +131,9 @@
     "Hwang Family San Francisco Victorian WFH Studio Home & Garden",
     "San Francisco British-style Prep School Campus (Hilltop view of Golden Gate)",
     "Grandma Aeja's Celadon Ceramic Studio & Showroom",
-    "Mr. & Mrs. Santos's Sunny California Orange Farm",
-    "Mr. & Mrs. Sato's San Francisco Artisan Ice Cream Cafe",
+    "Mr. & Mrs. Miller's Sunny California Orange Farm",
+    "Mr. & Mrs. Sato's Bustling San Francisco Family Restaurant",
     "Mr. & Mrs. Bang's SF Victorian Real Estate Office & Cable Car Street",
-    "Dr. & Mrs. Patel's San Francisco Community Hospital & Clinic"
+    "Dr. & Mrs. Brooks's San Francisco Community Hospital & Clinic"
   ]
 }
